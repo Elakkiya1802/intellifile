@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliFile | AI File Processing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>IntelliFile</h1>
+            <p>AI-Powered File Processing System</p>
+        </header>
+
+        <main>
+            <section class="upload-card">
+                <h2>Upload Your File</h2>
+                <p>Upload a PDF, CSV, or Excel file for processing.</p>
+
+                <input type="file" id="fileInput"
+                       accept=".pdf,.csv,.xlsx">
+
+                <button id="uploadBtn">Upload & Process</button>
+
+                <p id="status"></p>
+            </section>
+
+            <section class="result-card" id="resultCard">
+                <h2>Processing Result</h2>
+                <pre id="result"></pre>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by AWS S3, Lambda and Machine Learning</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
