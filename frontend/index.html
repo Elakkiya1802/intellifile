@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <div class="container">
         <header>
             <h1>IntelliFile</h1>
@@ -17,20 +15,26 @@
 
         <main>
             <section class="upload-card">
-                <h2>Upload Your File</h2>
-                <p>Upload a PDF, CSV, or Excel file for processing.</p>
+                <h2>Upload Your Files</h2>
+                <p>Select one or more PDF, CSV, or Excel files for processing.</p>
 
-                <input type="file" id="fileInput"
-                       accept=".pdf,.csv,.xlsx">
-
-                <button id="uploadBtn">Upload & Process</button>
-
-                <p id="status"></p>
+                <input type="file" id="fileInput" accept=".pdf,.csv,.xlsx" multiple>
+                <button id="uploadBtn">Upload &amp; Process</button>
+                <p id="status" role="status"></p>
             </section>
 
             <section class="result-card" id="resultCard">
-                <h2>Processing Result</h2>
+                <h2>Upload Processing Results</h2>
                 <pre id="result"></pre>
+            </section>
+
+            <section class="upload-card">
+                <h2>Find a Previously Processed File</h2>
+                <p>Enter the original filename, including its extension, to retrieve its saved details.</p>
+                <input type="text" id="searchFileName" placeholder="Example: resume.pdf">
+                <button id="searchBtn">Search File</button>
+                <p id="searchStatus" role="status"></p>
+                <pre id="searchResults"></pre>
             </section>
         </main>
 
